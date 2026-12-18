@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Glossary terms by category">
+<rect width="880" height="460" fill="#171106"/>
+<text x="40" y="52" font-family="monospace" font-size="24" font-weight="700" fill="#fef3c7">ARA 1490 — Terms by category</text>
+<text x="40" y="120" font-family="monospace" font-size="16" fill="#fde68a">Stars</text>
+<rect x="210" y="96" width="520" height="34" rx="17" fill="#f59e0b" opacity="0.9"/>
+<text x="746" y="120" font-family="monospace" font-size="16" font-weight="700" fill="#fffbeb">6</text>
+<text x="40" y="186" font-family="monospace" font-size="16" fill="#fde68a">Planets</text>
+<rect x="210" y="162" width="260" height="34" rx="17" fill="#f59e0b" opacity="0.9"/>
+<text x="486" y="186" font-family="monospace" font-size="16" font-weight="700" fill="#fffbeb">3</text>
+<text x="40" y="252" font-family="monospace" font-size="16" fill="#fde68a">Galaxies</text>
+<rect x="210" y="228" width="433" height="34" rx="17" fill="#f59e0b" opacity="0.9"/>
+<text x="659" y="252" font-family="monospace" font-size="16" font-weight="700" fill="#fffbeb">5</text>
+<text x="40" y="318" font-family="monospace" font-size="16" fill="#fde68a">Observation</text>
+<rect x="210" y="294" width="520" height="34" rx="17" fill="#f59e0b" opacity="0.9"/>
+<text x="746" y="318" font-family="monospace" font-size="16" font-weight="700" fill="#fffbeb">6</text>
+<text x="40" y="384" font-family="monospace" font-size="16" fill="#fde68a">Motion</text>
+<rect x="210" y="360" width="433" height="34" rx="17" fill="#f59e0b" opacity="0.9"/>
+<text x="659" y="384" font-family="monospace" font-size="16" font-weight="700" fill="#fffbeb">5</text>
+<text x="40" y="438" font-family="monospace" font-size="15" fill="#fcd34d">25 terms · EN / PT / ES</text>
+</svg>
